@@ -1,0 +1,24 @@
+- type: bookmarks
+  groups:
+    - title: Essentials
+      color: 200 50 50
+      links:
+        - title: Gmail
+          url: https://mail.google.com/mail/u/0/
+        - title: Amazon
+          url: https://www.amazon.com/
+        - title: Github
+          url: https://github.com/
+        - title: Genshin Impact (Character Builds)
+          url: https://docs.google.com/spreadsheets/d/e/2PACX-1vRq-sQxkvdbvaJtQAGG6iVz2q2UN9FCKZ8Mkyis87QHFptcOU3ViLh0_PJyMxFSgwJZrd10kbYpQFl1/pubhtml
+    - title: Entertainment
+      color: 10 70 50
+      links:
+        - title: Netflix
+          url: https://www.netflix.com/
+        - title: Disney+
+          url: https://www.disneyplus.com/
+        - title: YouTube
+          url: https://www.youtube.com/
+        - title: Prime Video
+          url: https://www.primevideo.com/

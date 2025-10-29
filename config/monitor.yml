@@ -1,0 +1,18 @@
+- type: monitor
+  cache: 1m
+  title: Services
+  sites:
+    - name: Home Assistant
+      url: http://10.20.45.10:8123
+      icon: https://www.home-assistant.io/images/favicon.ico
+      allow-insecure: true
+      
+    - name: Memos
+      url: http://10.20.45.50:5230
+      icon: https://usememos.com/logo.png
+      allow-insecure: true
+
+    - name: Immich
+      url: http://10.20.45.60:2283  
+      icon: https://immich.app/favicon.ico
+      allow-insecure: true

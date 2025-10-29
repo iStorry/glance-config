@@ -1,0 +1,4 @@
+- type: weather
+  location: Nagoya, Japan
+  units: metric
+  hour-format: 24h

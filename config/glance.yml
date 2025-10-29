@@ -1,0 +1,26 @@
+pages:
+  - name: Home
+  
+    columns:
+      - size: small
+        widgets:
+          $include: calendar.yml
+          $include: weather.yml
+          $include: twitch.yml
+
+      - size: full
+        widgets:
+          $include: search.yml
+          $include: bookmarks.yml
+          $include: youtube.yml
+          # $include: reddit.yml
+
+      - size: small
+        widgets:
+          $include: clock.yml
+          $include: todo.yml
+          $include: server.yml
+          $include: monitor.yml
+    
+
+          

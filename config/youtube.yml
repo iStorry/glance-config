@@ -1,0 +1,19 @@
+- type: videos
+  channels:
+    - UCQ3TV3Z4UHlNiiPSCsgvTsw # Doro44c
+    - UCpZy-Hfqcxf-R7nQzlv9Bvw # BrandonButch
+    - UCBJycsmduvYEL83R_U4JriQ # MKBHD
+    - UCbRP3c757lWg9M-U7TyEkXA # t3dotgg
+    - UCh5mLn90vUaB1PbRRx_AiaA # More Sidemen
+    - UCDogdKl7t7NHzQ95aEwkdMw # Sidemen
+    - UCsBjURrPoezykLs9EqgamOA # Fireship
+    - UC161d5peWbVcHdkhLJltscg # After Morning Mashup
+    - UCcLYOTz3ct6_lk9iLToxxAw # Mat Armstrong
+    - UCGmnsW623G1r-Chmo5RB4Yw # KSI
+    - UCgo5pn2U8qbl_WYXU8Q6f0w # Zy0x
+    - UCeeFfhMcJa1kjtfZAGskOCA # Tech Linked
+    - UCUyeluBRhGPCW4rPe_UvBZQ # The Primeagen
+    - UCXuqSBlHAE6Xw-yeJA0Tunw # Linus Tech Tips
+    - UCHnyfMqiRRG1u-2MsSQLbXA # Veritasium
+  limit: 12
+  style: grid-cards
